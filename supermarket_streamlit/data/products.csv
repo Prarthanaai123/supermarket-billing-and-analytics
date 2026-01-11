@@ -1,0 +1,121 @@
+product_id,code,name,category,price,stock
+1,P1001,Pure Mango Piece 1,Dairy,461.96,368
+2,P1002,Prime Coffee Box 2,Snacks,236.45,91
+3,P1003,Bright Milk Bar 3,Stationery,726.42,122
+4,P1004,Fresh Mango Pack 4,Household,546.08,234
+5,P1005,Prime Powder Bar 5,Groceries,88.54,107
+6,P1006,Bright Tea Piece 6,Bakery,413.78,379
+7,P1007,Tasty Coffee L 7,Dairy,855.53,169
+8,P1008,Fresh Chocolate Piece 8,Stationery,86.57,363
+9,P1009,Happy Biscuits Box 9,Household,1002.28,313
+10,P1010,Happy Toothpaste Pack 10,Stationery,20.92,463
+11,P1011,Pure Salt Bottle 11,Personal Care,236.42,479
+12,P1012,Smart Biscuits Bottle 12,Groceries,741.75,272
+13,P1013,Natural Shampoo Pack 13,Stationery,529.7,68
+14,P1014,Pure Shampoo Kg 14,Personal Care,639.23,189
+15,P1015,Smart Tea Piece 15,Snacks,75.07,207
+16,P1016,Fresh Coffee Bottle 16,Dairy,452.31,209
+17,P1017,Pure Coffee Bottle 17,Snacks,126.92,465
+18,P1018,Tasty Biscuits L 18,Personal Care,255.62,74
+19,P1019,Golden Salt Kg 19,Household,1180.21,150
+20,P1020,Daily Milk Bar 20,Beverages,1034.73,154
+21,P1021,Bright Coffee Box 21,Frozen,221.22,186
+22,P1022,Tasty Biscuits Piece 22,Bakery,35.65,108
+23,P1023,Prime Sugar Bottle 23,Groceries,1159.45,261
+24,P1024,Prime Rice Bottle 24,Personal Care,474.79,365
+25,P1025,Tasty Biscuits Pack 25,Household,135.25,359
+26,P1026,Smart Sugar Box 26,Frozen,304.41,463
+27,P1027,Tasty Butter Box 27,Dairy,164.01,283
+28,P1028,Golden Coffee Piece 28,Bakery,60.58,225
+29,P1029,Bright Biscuits Piece 29,Stationery,481.45,69
+30,P1030,Smart Oil Kg 30,Household,801.78,21
+31,P1031,Golden Powder L 31,Snacks,521.68,73
+32,P1032,Fresh Toothpaste Box 32,Beverages,665.12,329
+33,P1033,Tasty Biscuit Pack 33,Stationery,56.95,421
+34,P1034,Tasty Biscuit L 34,Bakery,934.66,181
+35,P1035,Daily Shampoo Bottle 35,Groceries,486.28,289
+36,P1036,Pure Shampoo Bottle 36,Dairy,878.18,290
+37,P1037,Happy Toothpaste Kg 37,Stationery,124.42,234
+38,P1038,Golden Butter Pack 38,Dairy,634.58,209
+39,P1039,Bright Chocolate Bar 39,Snacks,403.89,227
+40,P1040,Daily Powder Bar 40,Household,901.84,386
+41,P1041,Golden Salt Bottle 41,Beverages,997.91,429
+42,P1042,Bright Powder Pack 42,Personal Care,1159.0,207
+43,P1043,Natural Mango Pack 43,Personal Care,660.38,60
+44,P1044,Daily Coffee Pack 44,Household,369.6,320
+45,P1045,Smart Milk Pack 45,Frozen,107.97,346
+46,P1046,Pure Shampoo Bottle 46,Beverages,519.61,148
+47,P1047,Golden Cereal Bar 47,Beverages,254.48,491
+48,P1048,Daily Powder Bottle 48,Stationery,36.61,100
+49,P1049,Prime Shampoo Bottle 49,Household,859.38,438
+50,P1050,Daily Oil Piece 50,Personal Care,930.1,280
+51,P1051,Natural Powder L 51,Snacks,1113.04,60
+52,P1052,Prime Coffee Pack 52,Personal Care,1099.65,220
+53,P1053,Fresh Chips Bar 53,Household,755.49,437
+54,P1054,Smart Coffee Pack 54,Snacks,132.58,426
+55,P1055,Fresh Coffee Pack 55,Groceries,809.23,312
+56,P1056,Happy Milk Bar 56,Household,880.94,379
+57,P1057,Daily Cereal Box 57,Bakery,344.17,54
+58,P1058,Golden Chips Bar 58,Frozen,577.21,120
+59,P1059,Prime Cereal Bottle 59,Stationery,1166.62,150
+60,P1060,Prime Toothpaste Pack 60,Stationery,917.73,237
+61,P1061,Happy Paneer L 61,Frozen,298.46,417
+62,P1062,Fresh Toothpaste Pack 62,Stationery,602.68,412
+63,P1063,Happy Toothpaste Box 63,Household,858.58,365
+64,P1064,Prime Shampoo L 64,Beverages,49.99,480
+65,P1065,Tasty Chocolate Kg 65,Frozen,258.03,371
+66,P1066,Prime Milk L 66,Bakery,770.96,71
+67,P1067,Pure Rice Piece 67,Bakery,684.67,407
+68,P1068,Fresh Milk Bottle 68,Household,1090.93,426
+69,P1069,Golden Paneer L 69,Frozen,733.21,162
+70,P1070,Prime Oil Pack 70,Beverages,911.55,55
+71,P1071,Tasty Mango L 71,Dairy,1132.57,346
+72,P1072,Natural Juice L 72,Bakery,361.91,105
+73,P1073,Natural Soap Box 73,Dairy,1058.95,189
+74,P1074,Prime Rice Bar 74,Bakery,973.58,460
+75,P1075,Fresh Sugar Pack 75,Groceries,144.48,303
+76,P1076,Smart Cereal Bar 76,Bakery,968.33,63
+77,P1077,Golden Rice Bar 77,Snacks,511.48,465
+78,P1078,Golden Milk Bar 78,Snacks,656.42,367
+79,P1079,Prime Oil Pack 79,Household,440.43,209
+80,P1080,Smart Biscuit Pack 80,Snacks,149.86,396
+81,P1081,Tasty Chips Bar 81,Bakery,784.27,140
+82,P1082,Happy Biscuits Box 82,Personal Care,985.26,252
+83,P1083,Prime Biscuits L 83,Beverages,379.64,217
+84,P1084,Daily Butter Kg 84,Snacks,622.68,156
+85,P1085,Fresh Butter Bar 85,Snacks,592.1,244
+86,P1086,Pure Shampoo Box 86,Bakery,161.44,191
+87,P1087,Daily Soap Kg 87,Snacks,308.07,334
+88,P1088,Prime Salt Kg 88,Beverages,401.38,115
+89,P1089,Natural Shampoo Piece 89,Dairy,678.56,199
+90,P1090,Smart Powder Pack 90,Bakery,449.08,461
+91,P1091,Daily Toothpaste Box 91,Dairy,1155.69,314
+92,P1092,Pure Toothpaste Piece 92,Bakery,606.75,132
+93,P1093,Golden Biscuits Kg 93,Household,194.74,459
+94,P1094,Happy Tea Piece 94,Dairy,63.53,132
+95,P1095,Bright Cereal Kg 95,Groceries,1172.41,239
+96,P1096,Pure Paneer Bottle 96,Dairy,80.74,243
+97,P1097,Fresh Mango Kg 97,Beverages,1091.75,422
+98,P1098,Daily Chocolate Piece 98,Frozen,823.23,72
+99,P1099,Bright Paneer Bar 99,Groceries,597.55,179
+100,P1100,Pure Milk Piece 100,Beverages,672.41,266
+101,P1101,Bright Rice Bottle 101,Personal Care,813.12,222
+102,P1102,Smart Shampoo Box 102,Stationery,456.19,420
+103,P1103,Golden Rice Kg 103,Personal Care,879.3,299
+104,P1104,Fresh Salt Box 104,Household,574.95,117
+105,P1105,Pure Salt Bottle 105,Bakery,767.57,414
+106,P1106,Tasty Biscuit Piece 106,Beverages,983.39,163
+107,P1107,Prime Chocolate Bottle 107,Beverages,1005.66,143
+108,P1108,Tasty Mango Box 108,Personal Care,619.67,483
+109,P1109,Tasty Coffee Kg 109,Beverages,68.11,167
+110,P1110,Pure Oil Bottle 110,Groceries,404.63,439
+111,P1111,Natural Coffee Box 111,Frozen,39.57,470
+112,P1112,Happy Juice Bottle 112,Household,975.21,167
+113,P1113,Prime Mango Piece 113,Household,781.3,327
+114,P1114,Tasty Sugar Kg 114,Snacks,1129.82,443
+115,P1115,Daily Salt Piece 115,Bakery,476.35,357
+116,P1116,Tasty Shampoo Kg 116,Groceries,1008.5,286
+117,P1117,Pure Biscuits Box 117,Dairy,422.46,492
+118,P1118,Fresh Toothpaste Bar 118,Stationery,266.7,434
+119,P1119,Happy Sugar L 119,Bakery,1055.26,118
+120,P1120,Pure Oil Bar 120,Household,289.69,163

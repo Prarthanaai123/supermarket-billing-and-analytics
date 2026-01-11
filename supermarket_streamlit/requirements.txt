@@ -1,0 +1,10 @@
+streamlit>=1.25
+pandas
+numpy
+plotly
+altair
+scikit-learn
+mlxtend
+matplotlib
+seaborn
+joblib
